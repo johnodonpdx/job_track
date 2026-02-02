@@ -1,0 +1,3 @@
+## Making a new remote repo from CL
+gh auth login
+gh repo create <repo-name> --public --source=. --remote=origin
